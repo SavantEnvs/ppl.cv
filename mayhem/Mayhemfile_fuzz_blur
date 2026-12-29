@@ -1,0 +1,9 @@
+project: savantenvs/ppl.cv
+target: fuzz_blur
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_blur/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_blur
+    libfuzzer: true
+    timeout: 5

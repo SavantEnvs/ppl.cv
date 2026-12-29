@@ -1,0 +1,9 @@
+project: savantenvs/ppl.cv
+target: fuzz_remap
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_remap/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_remap
+    libfuzzer: true
+    timeout: 5

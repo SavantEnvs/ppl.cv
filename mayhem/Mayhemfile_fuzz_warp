@@ -1,0 +1,9 @@
+project: savantenvs/ppl.cv
+target: fuzz_warp
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_warp/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_warp
+    libfuzzer: true
+    timeout: 5

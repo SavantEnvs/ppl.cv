@@ -1,0 +1,9 @@
+project: savantenvs/ppl.cv
+target: fuzz_bilateral
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_bilateral/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_bilateral
+    libfuzzer: true
+    timeout: 5

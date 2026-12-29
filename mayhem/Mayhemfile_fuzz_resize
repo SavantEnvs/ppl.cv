@@ -1,0 +1,9 @@
+project: savantenvs/ppl.cv
+target: fuzz_resize
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_resize/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_resize
+    libfuzzer: true
+    timeout: 5

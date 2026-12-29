@@ -1,0 +1,9 @@
+project: savantenvs/ppl.cv
+target: fuzz_morph
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_morph/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_morph
+    libfuzzer: true
+    timeout: 5

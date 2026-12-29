@@ -1,0 +1,9 @@
+project: savantenvs/ppl.cv
+target: fuzz_imread_bmp
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_imread_bmp/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_imread_bmp
+    libfuzzer: true
+    timeout: 5
